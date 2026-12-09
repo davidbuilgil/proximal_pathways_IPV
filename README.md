@@ -1,6 +1,6 @@
 # How does socioeconomic disadvantage increase intimate partner violence? Unstructured time as a proximal situational pathway
 
-This repository contains the R code to reproduce the analyses reported in the accompanying paper, using data from the National Longitudinal Study of Adolescent to Adult Health (Add Health).
+This repository contains the R code to reproduce the analyses reported in the paper, using data from the National Longitudinal Study of Adolescent to Adult Health (Add Health).
 
 ## Data access
 
@@ -16,7 +16,7 @@ The descriptive analyses use Waves I–VI, while the multivariate analyses use W
 2. Open the RStudio project within the SRW and update the file paths in the R scripts to match the location of the Add Health data and your working folder.
 3. Ensure that the R packages required by the scripts are available in the SRW.
 4. Run the scripts in `scripts/` in dependency order: data preparation and harmonization, descriptive analyses, within-between regression models, mediation analyses (500 bootstrap replications), and weighted sensitivity analyses.
-5. Compare the results with those reported in the paper. The multivariate analytical sample comprises 13,437 respondents and 38,656 person-wave observations.
+5. Compare the results with those reported in the paper.
 
 All restricted-use data must remain within the authorized secure environment. Analytical outputs must be approved for release before being exported from the SRW.
 
